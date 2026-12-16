@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://rydee.pk"
+      "destination": "https://qa-origin.rydee.pk/$1"
     }
   ]
 }
