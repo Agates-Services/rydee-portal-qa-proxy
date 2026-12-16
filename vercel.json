@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://145.223.77"
+      "destination": "https://rydee.pk"
     }
   ]
 }
